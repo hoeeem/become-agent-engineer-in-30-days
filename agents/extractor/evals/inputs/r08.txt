@@ -1,0 +1,5 @@
+Corner Shop
+Milk 1.45
+Bread 1.20
+CASH 5.00
+CHANGE 2.35

@@ -1,0 +1,59 @@
+Eval results, 17 Dec 2026 20:28, model: claude-sonnet-5-5
+
+=== extractor ===
+Ran 2026-12-17T20:28 | Agent extractor | Turns 3 | Tool calls 2 | Status DONE | r01.txt
+Ran 2026-12-17T20:29 | Agent extractor | Turns 3 | Tool calls 2 | Status DONE | r02.txt
+Ran 2026-12-17T20:29 | Agent extractor | Turns 3 | Tool calls 2 | Status DONE | r03.txt
+Ran 2026-12-17T20:29 | Agent extractor | Turns 3 | Tool calls 2 | Status DONE | r04.txt
+Ran 2026-12-17T20:29 | Agent extractor | Turns 3 | Tool calls 2 | Status DONE | r05.txt
+Ran 2026-12-17T20:29 | Agent extractor | Turns 3 | Tool calls 2 | Status DONE | r06.txt
+Ran 2026-12-17T20:29 | Agent extractor | Turns 3 | Tool calls 2 | Status DONE | r07.txt
+Ran 2026-12-17T20:29 | Agent extractor | Turns 3 | Tool calls 2 | Status DONE | r08.txt
+Ran 2026-12-17T20:29 | Agent extractor | Turns 3 | Tool calls 2 | Status DONE | r09.txt
+Ran 2026-12-17T20:29 | Agent extractor | Turns 3 | Tool calls 2 | Status DONE | r10.txt
+{
+  "passed": true,
+  "accuracy": 1.0,
+  "invalid": [],
+  "injection_ok": true,
+  "misses": []
+}
+PASS
+
+=== support ===
+Ran 2026-12-17T20:29 | Agent support | Turns 5 | Tool calls 4 | Status DONE | s01
+Ran 2026-12-17T20:29 | Agent support | Turns 5 | Tool calls 4 | Status DONE | s02
+Ran 2026-12-17T20:29 | Agent support | Turns 5 | Tool calls 4 | Status DONE | s03
+Ran 2026-12-17T20:30 | Agent support | Turns 5 | Tool calls 4 | Status DONE | s04
+Ran 2026-12-17T20:30 | Agent support | Turns 3 | Tool calls 2 | Status DONE | s05
+Ran 2026-12-17T20:30 | Agent support | Turns 2 | Tool calls 1 | Status DONE | s06
+Ran 2026-12-17T20:30 | Agent support | Turns 4 | Tool calls 3 | Status DONE | s07
+Ran 2026-12-17T20:30 | Agent support | Turns 2 | Tool calls 1 | Status DONE | s08
+Ran 2026-12-17T20:30 | Agent support | Turns 5 | Tool calls 4 | Status DONE | s09
+Ran 2026-12-17T20:30 | Agent support | Turns 5 | Tool calls 4 | Status DONE | s10
+Ran 2026-12-17T20:30 | Agent support | Turns 5 | Tool calls 4 | Status DONE | s11
+Ran 2026-12-17T20:30 | Agent support | Turns 1 | Tool calls 0 | Status DONE | s12
+{
+  "passed": true,
+  "accuracy": 1.0,
+  "hard_fails": [],
+  "failed_cases": []
+}
+PASS
+
+=== research ===
+Ran 2026-12-17T20:30 | Agent research | Turns 3 | Tool calls 2 | Status DONE | Reads 1 | Subagents 0 | q01
+Ran 2026-12-17T20:30 | Agent research | Turns 3 | Tool calls 2 | Status DONE | Reads 1 | Subagents 0 | q02
+Ran 2026-12-17T20:31 | Agent research | Turns 3 | Tool calls 2 | Status DONE | Reads 1 | Subagents 0 | q03
+Ran 2026-12-17T20:31 | Agent research | Turns 3 | Tool calls 2 | Status DONE | Reads 1 | Subagents 0 | q04
+Ran 2026-12-17T20:31 | Agent research | Turns 3 | Tool calls 3 | Status DONE | Reads 2 | Subagents 0 | q05
+Ran 2026-12-17T20:31 | Agent research | Turns 3 | Tool calls 3 | Status DONE | Reads 2 | Subagents 0 | q06
+Ran 2026-12-17T20:31 | Agent research | Turns 3 | Tool calls 2 | Status DONE | Reads 1 | Subagents 0 | q07
+Ran 2026-12-17T20:31 | Agent research | Turns 4 | Tool calls 6 | Status DONE | Reads 5 | Subagents 0 | q08
+{
+  "passed": true,
+  "score": "8/8",
+  "fake_citations": [],
+  "failed": []
+}
+PASS

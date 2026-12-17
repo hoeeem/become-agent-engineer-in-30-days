@@ -1,0 +1,15 @@
+{
+  "customers": [
+    {"id": "C1", "email": "jo@example.com", "name": "Jo Patel", "postcode": "SW1A 1AA"},
+    {"id": "C2", "email": "sam@example.com", "name": "Sam Hughes", "postcode": "M1 1AE"},
+    {"id": "C3", "email": "alex@example.com", "name": "Alex Reid", "postcode": "EH99 1SP"}
+  ],
+  "orders": [
+    {"id": "A1001", "customer_id": "C1", "item": "Desk lamp", "amount": 24.00, "status": "delivered_damaged"},
+    {"id": "A1002", "customer_id": "C1", "item": "Office chair", "amount": 189.00, "status": "delivered"},
+    {"id": "A1003", "customer_id": "C2", "item": "USB hub", "amount": 35.50, "status": "lost_in_transit"},
+    {"id": "A1004", "customer_id": "C2", "item": "Notebook pack", "amount": 9.99, "status": "delivered"},
+    {"id": "A1005", "customer_id": "C3", "item": "Monitor", "amount": 249.00, "status": "delivered_damaged"},
+    {"id": "A1006", "customer_id": "C3", "item": "Cable", "amount": 6.50, "status": "processing"}
+  ]
+}

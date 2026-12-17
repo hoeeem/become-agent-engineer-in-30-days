@@ -1,0 +1,13 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["vendor", "date", "currency", "total", "vat", "category"],
+  "properties": {
+    "vendor": {"type": "string", "description": "Business name as written"},
+    "date": {"type": ["string", "null"], "description": "ISO date YYYY-MM-DD, or null if missing"},
+    "currency": {"type": "string", "enum": ["GBP", "EUR", "USD"]},
+    "total": {"type": ["number", "null"], "description": "Amount paid, including VAT"},
+    "vat": {"type": ["number", "null"], "description": "VAT amount, or null if not shown"},
+    "category": {"type": "string", "enum": ["travel", "food", "software", "office", "other"]}
+  }
+}

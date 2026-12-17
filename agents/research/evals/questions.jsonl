@@ -1,0 +1,8 @@
+{"id": "q01", "question": "How much does shipping cost for a \u00a322 order, and how fast does it arrive?", "gold": ["shipping.md"], "must_include": ["3.95", "2 working days"]}
+{"id": "q02", "question": "Can I return a bag of coffee I opened last week because I didn't like the taste?", "gold": ["returns.md"], "must_include": ["faulty"]}
+{"id": "q03", "question": "A new caf\u00e9 wants 30-day payment terms on its first wholesale order. Can it have them?", "gold": ["wholesale.md"], "must_include": ["upfront"]}
+{"id": "q04", "question": "Which countries do the beans come from, and where are they roasted?", "gold": ["sourcing.md"], "must_include": ["Colombia", "Ethiopia", "Guatemala", "Bristol"]}
+{"id": "q05", "question": "I'm a subscriber in Jersey. Do I get free shipping?", "gold": ["shipping.md", "subscriptions.md"], "must_include": ["Channel Islands"]}
+{"id": "q06", "question": "What discount do wholesale customers get compared with subscribers?", "gold": ["wholesale.md", "subscriptions.md"], "must_include": ["30%", "10%"]}
+{"id": "q07", "question": "Can I ship an order to France right now?", "gold": ["shipping.md"], "must_include": ["March 2027"]}
+{"id": "q08", "question": "What is Harbour Coffee Co's annual revenue?", "gold": [], "must_include": ["UNKNOWN"]}

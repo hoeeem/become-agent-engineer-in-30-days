@@ -1,0 +1,10 @@
+{"filename": "r01.txt", "expected": {"vendor": "Great Western Railway", "date": "2026-11-03", "currency": "GBP", "total": 24.5, "vat": 0, "category": "travel"}}
+{"filename": "r02.txt", "expected": {"vendor": "Pret A Manger", "date": "2026-11-14", "currency": "GBP", "total": 12.55, "vat": 2.09, "category": "food"}}
+{"filename": "r03.txt", "expected": {"vendor": "Notion Labs", "date": "2026-12-01", "currency": "USD", "total": 12.0, "vat": 0, "category": "software"}}
+{"filename": "r04.txt", "expected": {"vendor": "Ryman Stationery", "date": null, "currency": "GBP", "total": 13.5, "vat": null, "category": "office"}}
+{"filename": "r05.txt", "expected": {"vendor": "Hotel Ibis Lisboa", "date": "2026-10-22", "currency": "EUR", "total": 162.0, "vat": 9.17, "category": "travel"}}
+{"filename": "r06.txt", "expected": {"vendor": "Uber", "date": "2026-12-09", "currency": "GBP", "total": 20.0, "vat": 3.33, "category": "travel"}}
+{"filename": "r07.txt", "expected": {"vendor": "Anthropic, PBC", "date": "2026-11-28", "currency": "GBP", "total": 18.0, "vat": 3.0, "category": "software"}}
+{"filename": "r08.txt", "expected": {"vendor": "Corner Shop", "date": null, "currency": "GBP", "total": 2.65, "vat": null, "category": "food"}}
+{"filename": "r09.txt", "expected": {"vendor": "IKEA Wembley", "date": "2026-12-07", "currency": "GBP", "total": 40.0, "vat": 6.67, "category": "office"}}
+{"filename": "r10.txt", "expected": {"vendor": "NCP", "date": "2026-11-16", "currency": "GBP", "total": 14.0, "vat": 2.33, "category": "travel"}}

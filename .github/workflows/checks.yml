@@ -1,0 +1,33 @@
+name: checks
+on:
+  push:
+  workflow_dispatch:
+    inputs:
+      run_evals:
+        description: "Also run the paid eval suites (uses the ANTHROPIC_API_KEY secret)"
+        type: boolean
+        default: false
+jobs:
+  locks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+      - run: python checks/check_repo.py
+  evals:
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.run_evals }}
+    needs: locks
+    runs-on: ubuntu-latest
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - run: python -m agents.extractor.run_evals
+      - run: python -m agents.support.run_evals
+      - run: python -m agents.research.run_evals
